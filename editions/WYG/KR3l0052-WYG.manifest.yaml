@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR3l0052/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3l0052/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 國老談苑
+  date: '2015-08-24 23:38:41.008700'
+  source:
+    repository: kanripo
+    path: KR3l0052
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3l0052_000-WYG.yaml, hash: 'sha256:cfa0fcba99a1cc831d7ad1edcfd426d027f93749adad6830e6ae97877f311d5a'}
+  - {seq: 1, filename: KR3l0052_001-WYG.yaml, hash: 'sha256:d3f58978389b6de4d575dbe6e49064a4aa622d8f6a8a658b3a09be1038548e8c'}
+  - {seq: 2, filename: KR3l0052_002-WYG.yaml, hash: 'sha256:e3486b49ba2fda17956f610e39c057b6274c02a815c6e91070f9592ab8f37e63'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3l0052_000-WYG.markers.yaml, hash: 'sha256:e96af3925809b618ce4545fb79f3e83ab0f5910af8cbf4abf9a108760881d31c'}
+  - {seq: 1, role: markers, filename: assets/KR3l0052_001-WYG.markers.yaml, hash: 'sha256:99998f4ee72ffb2c1a8b8988e460e8996f42d2baa13192e2a936186c4ad6e1a0'}
+  - {seq: 2, role: markers, filename: assets/KR3l0052_002-WYG.markers.yaml, hash: 'sha256:bf9f000107c227913da9b4de0d814d131fe3b9728b461e9a2d1d178a6b5bd501'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3l0052_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 385
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3l0052_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 3503
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3l0052_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 3259
+  label: 卷二
+  type: section
+  level: 1
+hash: sha256:9fab891bd34533cb3db1d7f9e2087fbdcc4d5b9a36a0caf01423d65d228d2a80
